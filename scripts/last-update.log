@@ -1,7 +1,7 @@
-=== RESUMEN UPDATE 2026-11-30 20:44 ===
+=== RESUMEN UPDATE 2026-12-02 05:18 ===
 
 Archivos modificados:
-  2 archivos cambiados
+  3 archivos cambiados
 
 Archivos nuevos:
   0 archivos nuevos
@@ -11,9 +11,10 @@ Total: 4700 juegos (4700 procesados)
 Actualizados: 0 | Sin cambios: 0
 No encontrado: 4687 | Saltados: 13
 Códigos nuevos: 0 | Movidos a expirados: 0
-Tiempo: 143.0s | Concurrencia: 10
+Tiempo: 146.2s | Concurrencia: 10
 
 Detalle cambios:
+data/gameguide-urls.json
 scripts/last-update.log
 scripts/update-codes-report.log
 
